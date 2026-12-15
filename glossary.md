@@ -1,3 +1,3 @@
 - **repository**: là một không gian lưu trữ trên đám mây, dùng để chứa tất cả tệp, mã nguồn, tài liệu và lịch sử thay đổi của một dự án lập trình.
-- **commit**: commit a.
+- **commit**: commit là một bản ghi có lưu lại mã và nội dung, khi chưa push lên repo thì nó vẫn nằm trong máy local.
 - **branch**: là một nhánh, HEAD ở nhánh nào thì ta đang làm việc trên nhánh đó.
